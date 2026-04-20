@@ -1,21 +1,23 @@
-How to become a bad developer/A pep talk
+How to Become a Bad Developer
 
-mental work - mental work requires either, strong mental discipline if you don't naturally love what you do, or loving it so much your mind naturally wants to focus on that.
-you can't simultaneously mentally solve life problems and be as productive as you should be when it comes to mental work - (the myth of multitasking). 
+A pep talk to help you change your ways
 
-not caring - when you're new you're slightly motivated by fear, after a while you get more comfortable, more complacent - whether good or bad if you're not incredibly internally motivated by love of this work then focus can become a real struggle and bad habits can develop. 
+Mental work - mental work requires either, strong mental discipline if you don't naturally love what you do, or loving it so much your mind naturally wants to focus on that.
+You can't simultaneously mentally solve life problems and be as productive as you should be when it comes to mental work - (the myth of multitasking). 
+
+Not caring - when you're new you're slightly motivated by fear, after a while you get more comfortable, more complacent - whether good or bad, if you're not incredibly internally motivated by love of this work then focus can become a real struggle and bad habits can develop. 
 
 From my experience here are examples of some of the bad habits:
 - not having strong enough opinions ("strong opinions loosely held" as they (Kelly Adams specifically) say! - truly helps you write better code)
 - copying/pattern recognition = guessing => time wasting (because you're mind is working on something else unrelated you're practicing lazy problem solving)
  vs. don't guess - guessing and hoping is literally such a wrong way to go about coding -, keep asking why 
 - having a mentality like this: 
-this is going slow right now -"I'm not being disciplined with my thoughts and my mind is wandering frequently while investigating the work item. But, there's no rush now.
+	this is going slow right now -"I'm not being disciplined with my thoughts and my mind is wandering frequently while investigating the work item. But, there's no rush now.
 	The actual code I actually don't have a good grasp of I'm sure I can finish in 1 day"-
 
-****!!!WRONG!!!*****
+	****!!!WRONG!!!*****
 
-unreasonable estimate - you don't know and are guessing. the only progress that matters is line by line updates and testing. not just poking around files thinking about it.
+	-unreasonable estimate - you don't know and are guessing. The only progress that matters is line by line updates and testing. Not just poking around files thinking about it.
 
 Here are some questions I've found helpful to reel my focus back to coding:
 

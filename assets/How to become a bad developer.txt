@@ -1,0 +1,40 @@
+How to become a bad developer/A pep talk
+
+mental work - mental work requires either, strong mental discipline if you don't naturally love what you do, or loving it so much your mind naturally wants to focus on that.
+you can't simultaneously mentally solve life problems and be as productive as you should be when it comes to mental work - (the myth of multitasking). 
+
+not caring - when you're new you're slightly motivated by fear, after a while you get more comfortable, more complacent - whether good or bad if you're not incredibly internally motivated by love of this work then focus can become a real struggle and bad habits can develop. 
+
+From my experience here are examples of some of the bad habits:
+- not having strong enough opinions ("strong opinions loosely held" as they (Kelly Adams specifically) say! - truly helps you write better code)
+- copying/pattern recognition = guessing => time wasting (because you're mind is working on something else unrelated you're practicing lazy problem solving)
+ vs. don't guess - guessing and hoping is literally such a wrong way to go about coding -, keep asking why 
+- having a mentality like this: 
+this is going slow right now -"I'm not being disciplined with my thoughts and my mind is wandering frequently while investigating the work item. But, there's no rush now.
+	The actual code I actually don't have a good grasp of I'm sure I can finish in 1 day"-
+
+****!!!WRONG!!!*****
+
+unreasonable estimate - you don't know and are guessing. the only progress that matters is line by line updates and testing. not just poking around files thinking about it.
+
+Here are some questions I've found helpful to reel my focus back to coding:
+
+WHAT ARE YOU DOING?
+WHAT'S YOURE NEXT STEP?
+WHAT TIME IS IT?
+HOW LONG SHOULD THAT TAKE YOU?
+
+WHAT HAVE YOU ACCOMPLISHED IN THE LAST 2 HOURS?
+ARE YOU DOING WHAT YOU THOUGHT YOU WOULD BE/HOW WAS YOUR ESTIMATION FOR TODAY OFF?
+
+DON'T BE LAZY
+CHANGE YOUR BAD HABITS
+INEFFICIENT HABITS ARE BAD HABITS
+
+habits - hitting a rut like I've hit is due to bad habits forming. So no - while I may have attention issues/genetics/whatever that make me more predisposed to this struggle, 
+making these questions a habit, making caring a habit, making new mental patterns a habit can course correct and you *might not* need adderall or a career change :).
+
+But it all starts with some courageous honesty.
+Cheers to new habits!
+
+-Olivia
